@@ -1,7 +1,0 @@
-{
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "kashmi-billing",
-  "main": "src/index.js",
-  "compatibility_date": "2026-12-17",
-  "observability": { "enabled": true }
-}

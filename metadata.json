@@ -1,0 +1,8 @@
+{
+  "name": "Kashmi Billing",
+  "description": "Billing app for M/s Kashmi Electric Store with invoice builder, digital Urdu signature, quick items rate list, saved bill history with JSON backup, printing, WhatsApp sharing, and AI bill image scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kashmi Billing</string>
+    <string name="store_title">Kashmi Electric Store</string>
+    <string name="store_header_name">M/s KASHMI ELECTRIC STORE</string>
+    <string name="store_prop_label">Prop:</string>
+    <string name="store_prop_name">Sarfaraz Ahmad</string>
+    <string name="store_address">Near Petrol Pump, Jansath Morna Road, Kakrauli</string>
+    <string name="store_mob_label">Mob:</string>
+    <string name="store_mob_numbers">9568120045, 8126766836</string>
+    <string name="status_auto_saved">Auto-saved</string>
+    <string name="status_saving">Saving...</string>
+    <string name="status_storage_error">Storage error — export backup</string>
+    <string name="bills_chip_format">Bills (%1$d)</string>
+
+    <string name="nav_bill">Bill</string>
+    <string name="nav_history">History</string>
+    <string name="nav_items">Items</string>
+
+    <string name="label_customer_name">Customer Name</string>
+    <string name="hint_customer_name">Customer ka naam</string>
+    <string name="label_date">Date</string>
+    <string name="label_bill_no">Bill No.</string>
+    <string name="hint_bill_no">e.g. 101</string>
+    <string name="label_customer_mobile">Customer Mobile</string>
+    <string name="hint_optional">Optional</string>
+
+    <string name="col_item_description">Item Description</string>
+    <string name="hint_item_description">Wire / LED / Switch…</string>
+    <string name="col_qty">Qty</string>
+    <string name="col_rate">Rate (₹)</string>
+    <string name="col_amount">Amount (₹)</string>
+    <string name="section_items">Items</string>
+    <string name="items_count_format">%1$d item(s)</string>
+
+    <string name="label_subtotal">Subtotal</string>
+    <string name="label_discount">Discount (₹)</string>
+    <string name="label_gst_percent">GST (%)</string>
+    <string name="label_gst_amount">GST Amount</string>
+    <string name="label_grand_total">Grand Total</string>
+    <string name="currency_format">₹ %1$.2f</string>
+
+    <string name="sig_badge">Digital Signature</string>
+    <string name="sig_urdu_name">سرفراز احمد</string>
+    <string name="sig_caption">Authorized Signatory • Sarfaraz Ahmad</string>
+    <string name="print_footer">Thank you for shopping with Kashmi Electric Store!</string>
+
+    <string name="label_print_format">Print Format:</string>
+    <string name="format_a4">Standard / A4</string>
+    <string name="format_thermal_80">Thermal 80mm</string>
+
+    <string name="btn_add_item">Add Item</string>
+    <string name="btn_save_bill">Save Bill</string>
+    <string name="btn_print_pdf">Print / PDF</string>
+    <string name="btn_whatsapp">WhatsApp</string>
+    <string name="btn_new_bill">New Bill</string>
+    <string name="btn_scan_bill">Scan Bill Image</string>
+    <string name="scan_bill_desc">Extract bill number, HSN codes, nug count, amount &amp; cancelled status from a photo</string>
+
+    <string name="history_title">Saved Bills</string>
+    <string name="history_empty_title">No saved bills yet</string>
+    <string name="history_empty_subtitle">Tap Save Bill on the Bill tab to store an invoice here.</string>
+    <string name="btn_load">Load</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_export_backup">Export Backup</string>
+    <string name="btn_import_backup">Import Backup</string>
+
+    <string name="items_title">Quick Items (Rate List)</string>
+    <string name="hint_preset_name">e.g. 1.5mm Wire Bundle</string>
+    <string name="hint_preset_rate">Rate (₹)</string>
+    <string name="btn_save_preset">Save to Quick Items</string>
+    <string name="items_empty_title">No quick items saved</string>
+    <string name="items_empty_subtitle">Add frequently sold wires, LEDs, switches, and rates for one-tap billing.</string>
+    <string name="btn_add_to_bill">Add</string>
+
+    <string name="msg_bill_saved">Bill saved to history</string>
+    <string name="msg_bill_loaded">Bill loaded</string>
+    <string name="msg_bill_deleted">Bill deleted</string>
+    <string name="msg_new_bill_ready">New bill started</string>
+    <string name="msg_preset_added">Saved to quick items</string>
+    <string name="msg_preset_deleted">Quick item removed</string>
+    <string name="msg_preset_inserted">Added %1$s to bill</string>
+    <string name="msg_preset_name_required">Enter an item name first</string>
+    <string name="msg_backup_exported">Backup exported</string>
+    <string name="msg_backup_imported">Imported %1$d bill(s) and %2$d item(s)</string>
+    <string name="msg_backup_failed">Backup failed: %1$s</string>
+    <string name="msg_print_started">Opening print preview</string>
+    <string name="msg_whatsapp_missing">WhatsApp not installed — opening share sheet</string>
+    <string name="msg_scan_applied">Scanned details applied to bill</string>
+    <string name="msg_scan_cancelled_warning">Warning: This bill image appears to be marked CANCELLED.</string>
+    <string name="msg_scan_empty">Could not read that image. Please try a clearer photo.</string>
+
+    <string name="dialog_scan_title">Scan Bill Result</string>
+    <string name="dialog_scan_bill_no">Bill No.</string>
+    <string name="dialog_scan_amount">Amount (₹)</string>
+    <string name="dialog_scan_nug">Nug Count</string>
+    <string name="dialog_scan_hsn">HSN Codes</string>
+    <string name="dialog_scan_status">Status</string>
+    <string name="dialog_scan_status_cancelled">Cancelled</string>
+    <string name="dialog_scan_status_valid">Active / Valid</string>
+    <string name="dialog_apply_to_bill">Apply to Bill</string>
+    <string name="dialog_dismiss">Close</string>
+
+    <string name="dialog_new_bill_title">Start a new bill?</string>
+    <string name="dialog_new_bill_message">The current draft will be cleared. Save it to History first if you want to keep it.</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_delete_bill_title">Delete saved bill?</string>
+    <string name="dialog_delete_bill_message">Remove this bill permanently from saved history?</string>
+
+    <string name="cd_remove_item">Remove item row</string>
+    <string name="cd_pick_date">Pick bill date</string>
+    <string name="cd_scan_bill_image">Scan electrical store bill image</string>
+    <string name="cd_load_bill">Load bill</string>
+    <string name="cd_delete_bill">Delete bill</string>
+    <string name="cd_add_preset_to_bill">Add quick item to bill</string>
+    <string name="cd_delete_preset">Delete quick item</string>
+</resources>
